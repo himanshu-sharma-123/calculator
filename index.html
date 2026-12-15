@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#f4f6f9" />
+  <title>All-in-One Smart Calculator</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <div class="header-left">
+        <button class="icon-btn" id="navBtn" title="Menu / Back">☰</button>
+        <h1 id="headerTitle">Home</h1>
+      </div>
+      <div class="header-actions">
+        <button class="icon-btn" id="historyBtn" title="Calculation History">🕒</button>
+        <button class="icon-btn" id="themeBtn" title="Toggle Theme">🌙</button>
+      </div>
+    </header>
+
+    <!-- HOME SCREEN -->
+    <div id="homeScreen">
+      <div class="search-wrap">
+        <input type="text" id="searchInput" class="search-input" placeholder="Search calculator (e.g. GST, Kirana, Matrix, SIP)..." />
+      </div>
+
+      <div id="pinnedSection" class="hidden">
+        <div class="section-label">📌 Pinned Favorites</div>
+        <div class="tool-list" id="pinnedList"></div>
+      </div>
+
+      <div class="section-label">All Calculators (22)</div>
+      <div class="tool-list" id="allToolsList"></div>
+    </div>
+
+    <!-- ACTIVE CALCULATOR SCREEN -->
+    <div id="toolView" class="tool-view"></div>
+  </div>
+
+  <!-- Bottom Sheet -->
+  <div class="overlay" id="modalOverlay">
+    <div class="sheet" id="modalContent"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
